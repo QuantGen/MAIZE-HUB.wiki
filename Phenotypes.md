@@ -1,3 +1,4 @@
+|--------|---------------------|
 | Input  | source/Phenotype <br> source/Metadata <br/>| 
 | Output | output/PHENO.csv | 
 | Code   |[1_get_phenotype.R]() |
