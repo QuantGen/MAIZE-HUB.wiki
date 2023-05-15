@@ -1,14 +1,15 @@
 
- Input: 
+* Input 
  - source/Phenotype 
  - source/Metadata
  - source/Agronomic_information 
 
- Output:
+* Output:
  - output/PHENO.csv 
 
- Code:   
+* Code:   
  - [1_get_phenotype.R]
+
 
 
 Running the code
