@@ -1,2 +1,2 @@
-# [Data curation]
-# [Data analysis]
+ - [Data curation]
+ - [Data analysis]
