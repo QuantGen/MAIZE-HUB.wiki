@@ -10,9 +10,8 @@
 * **Code**
   - [code/1_get_phenotype.R](https://github.com/QuantGen/MAIZE-HUB/blob/main/pipeline_ecov/1_phenotypes/code/1_get_phenotype.R)
 
-
 <br>
-<\br>
+
 Running the code in the terminal
 ```
 cd pipeline_ecov/1_phenotypes/code
