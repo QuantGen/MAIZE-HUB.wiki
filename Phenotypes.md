@@ -12,7 +12,8 @@
 
 
 
-Running the code
+Running the code in the terminal
 ```
+cd pipeline_ecov/1_phenotypes/code
 sbatch 1_get_phenotype.R
 ```
