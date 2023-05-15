@@ -1,14 +1,14 @@
 
 * Input 
-  - [source/Phenotype](https://github.com/QuantGen/MAIZE-HUB/tree/main/source/Phenotype)
-  - [source/Metadata](https://github.com/QuantGen/MAIZE-HUB/tree/main/source/Metadata)
-  - [source/Agronomic_information](https://github.com/QuantGen/MAIZE-HUB/tree/main/source/Agronomic_information)
+  - [../source/Phenotype](https://github.com/QuantGen/MAIZE-HUB/tree/main/source/Phenotype)
+  - [../source/Metadata](https://github.com/QuantGen/MAIZE-HUB/tree/main/source/Metadata)
+  - [../source/Agronomic_information](https://github.com/QuantGen/MAIZE-HUB/tree/main/source/Agronomic_information)
 
 * Output:
   - output/PHENO.csv 
 
 * Code:   
-  - [1_get_phenotype.R](https://github.com/QuantGen/MAIZE-HUB/blob/main/pipeline_ecov/1_phenotypes/code/1_get_phenotype.R)
+  - [code/1_get_phenotype.R](https://github.com/QuantGen/MAIZE-HUB/blob/main/pipeline_ecov/1_phenotypes/code/1_get_phenotype.R)
 
 
 
