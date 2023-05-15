@@ -1,14 +1,14 @@
 
 * Input 
- - source/Phenotype 
- - source/Metadata
- - source/Agronomic_information 
+  - source/Phenotype 
+  - source/Metadata
+  - source/Agronomic_information 
 
 * Output:
- - output/PHENO.csv 
+  - output/PHENO.csv 
 
 * Code:   
- - [1_get_phenotype.R]
+  - [1_get_phenotype.R]
 
 
 
