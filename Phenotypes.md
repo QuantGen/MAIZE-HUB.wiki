@@ -1,7 +1,12 @@
-|  | |
-| Input  | source/Phenotype, source/Metadata | 
-| Output | output/PHENO.csv | 
-| Code   |[1_get_phenotype.R]() |
+
+ Input: 
+ - source/Phenotype 
+ - source/Metadata
+ - source/Agronomic_information 
+ Output:
+ - output/PHENO.csv | 
+ Code:   
+ - [1_get_phenotype.R]
 
 
 Running the code
