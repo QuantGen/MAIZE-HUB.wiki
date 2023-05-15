@@ -1,3 +1,3 @@
-* [Data curation](https://github.com/QuantGen/MAIZE-HUB/blob/main/pipeline_data_curation.md)
+* [Data curation](https://github.com/QuantGen/MAIZE-HUB/wiki/Pipeline-data-curation)
 
 * [Data analysis]()
