@@ -14,3 +14,7 @@ Running the code in the terminal
 cd pipeline_ecov/4_weather/code
 sbatch 1_get_met_apsim.R
 ```
+
+<br>
+
+<- [Back](https://github.com/QuantGen/MAIZE-HUB/wiki/Pipeline-data-curation)
