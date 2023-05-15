@@ -14,6 +14,7 @@
 
 Running the code in the terminal
 ```
-cd pipeline_ecov/1_phenotypes/code
-sbatch 1_get_phenotype.R
+cd pipeline_ecov/2_genotypes/code
+sbatch 1_SNP_filter_codify.sub
+sbatch 2_LD_prune_genotypes.R
 ```
