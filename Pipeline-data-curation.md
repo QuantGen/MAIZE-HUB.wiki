@@ -9,4 +9,4 @@
 
 <br>
 
-<- [Back](https://github.com/QuantGen/MAIZE-HUB/wiki/Pipeline-data-curation)
+<- [Back](https://github.com/QuantGen/MAIZE-HUB/wiki)
