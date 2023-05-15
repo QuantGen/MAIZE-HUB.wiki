@@ -16,3 +16,6 @@ Running the code in the terminal
 cd pipeline_ecov/5_APSIM/code
 sbatch 1_apsim_sim.sub
 ```
+<br>
+
+<- [Back](https://github.com/QuantGen/MAIZE-HUB/wiki/Pipeline-data-curation)
