@@ -1,5 +1,5 @@
 
-* [Phenotypes]()
+* [Phenotypes](https://github.com/QuantGen/MAIZE-HUB/wiki/Phenotypes)
 * [Genotypes]()
 * [Year-location summary]()
 * [Weather]()
