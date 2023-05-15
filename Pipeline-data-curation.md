@@ -6,3 +6,7 @@
 5. [APSIM](https://github.com/QuantGen/MAIZE-HUB/wiki/APSIM)
 6. [Environmental covariates](https://github.com/QuantGen/MAIZE-HUB/wiki/Environmental-covariates)
 7. [GDD](https://github.com/QuantGen/MAIZE-HUB/wiki/GDD)
+
+<br>
+
+<- [Back](https://github.com/QuantGen/MAIZE-HUB/wiki/Pipeline-data-curation)
