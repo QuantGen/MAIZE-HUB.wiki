@@ -14,3 +14,7 @@ Running the code in the terminal
 cd pipeline_ecov/6_ecov/code
 sbatch 1_get_env_cov.R
 ```
+
+<br>
+
+<- [Back](https://github.com/QuantGen/MAIZE-HUB/wiki/Pipeline-data-curation)
