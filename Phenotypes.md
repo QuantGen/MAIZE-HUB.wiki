@@ -1,6 +1,6 @@
-| **Input**  | source/Phenotype/ <br> source/Metadata/ | 
-| **Output** | output/PHENO.csv | 
-| **Code**   |[1_get_phenotype.R]() |
+| Input  | source/Phenotype/ <br> source/Metadata/ | 
+| Output | output/PHENO.csv | 
+| Code   |[1_get_phenotype.R]() |
 
 
 Running the code
